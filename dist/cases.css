@@ -37,3 +37,12 @@ dialog.email-dialog{position:fixed;inset:0;margin:auto;border:0;border-radius:28
 html:has(.email-dialog[open]){overflow:hidden}
 html.smooth-wheel{scroll-behavior:auto}
 @media(prefers-reduced-motion:reduce){html,.projects{scroll-behavior:auto}}
+footer {
+  display: grid;
+  justify-items: center;
+  gap: 24px;
+  padding: clamp(48px, 6vw, 88px) 6.25%;
+  background: #e3ebfa;
+  text-align: center;
+}
+footer h2 { margin: 0; }
