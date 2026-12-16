@@ -1,1 +1,27 @@
-.case-cover{box-sizing:border-box;width:100%;aspect-ratio:1.65;display:flex;align-items:center;justify-content:center;gap:4%;padding:8%;background:white;border:1px solid #e8e8ed;border-radius:24px;overflow:hidden;color:#1d1d1f}.case-cover img{width:100%;height:100%;min-height:0;object-fit:contain}.case-cover img.mark{width:16%;height:auto}.case-cover b{font:700 clamp(18px,2.1vw,34px)/1.06 Nunito,sans-serif;letter-spacing:-.035em}.case-cover .fyjc{font-size:clamp(40px,6vw,78px);color:#233e65}.fyjc span{display:block;font-size:.35em;letter-spacing:0}.project>a:first-child{display:block;text-decoration:none}.project a.pill{display:inline-flex;text-decoration:none}.study{margin:0;color:#1d1d1f;font:400 18px/1.56 Nunito,system-ui,sans-serif}.study *{box-sizing:border-box}.study a{color:#0066cc;text-underline-offset:4px}.study nav{display:flex;justify-content:space-between;align-items:center;max-width:1080px;margin:auto;padding:14px 5%;border-bottom:1px solid #ddd}.study nav a{color:inherit;text-decoration:none;font-weight:700}.study nav div{display:flex;gap:18px;font-size:15px}.study main{max-width:1000px;padding:0 6% 80px;margin:auto;box-sizing:content-box}.study header{padding:clamp(44px,7vw,96px) 0 32px}.study header>a{font-size:16px}.study .field{margin:40px 0 8px;font-weight:700}.study h1,.study h2{line-height:1.05;letter-spacing:-.045em;margin:0}.study h1{font-size:clamp(42px,7vw,84px)}.study .summary{font-size:clamp(22px,3vw,34px);line-height:1.2;margin:20px 0 12px}.study header p:last-child{color:#626266}.study .case-cover{max-height:430px;padding:5%;background:#fff}.story{max-width:680px;margin:auto}.story section{margin:clamp(40px,6vw,72px) 0}.story h2{font-size:clamp(28px,4vw,42px)}.story p{margin:16px 0}.story footer{display:flex;align-items:center;gap:24px;flex-wrap:wrap}.study .action{background:#0071e3;color:white;text-decoration:none;border-radius:32px;padding:11px 21px}@media(prefers-reduced-motion:no-preference){.study header{animation:arrive .85s ease-out both}@keyframes arrive{from{opacity:0;transform:translateY(14px)}}}
+.case-cover{aspect-ratio:1.5;background:white;border-radius:24px;overflow:hidden}
+.case-cover img,.feature>img{width:100%;height:100%;display:block;object-fit:cover}
+.project>a:first-child,.project a.pill{display:inline-block;text-decoration:none}
+.project>a:first-child{width:100%;display:block}
+.case-cover img{transition:transform .45s ease}
+.project>a:hover img{transform:scale(1.025)}
+.study nav [aria-current]{color:#0071e3}
+.study .pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;text-decoration:none}
+.study .back{gap:7px;background:#eeeef0;color:#1d1d1f;margin-bottom:32px}
+.study .back:hover{background:#e2e2e6}
+.back svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.study a:focus-visible{outline:3px solid #0071e3;outline-offset:4px}
+.study .page-header p{margin-bottom:0}
+.feature,.chapter{display:grid;align-items:center;grid-template-columns:1fr 1.12fr;gap:clamp(32px,5vw,90px)}
+.feature{margin:0 3.125%;padding:clamp(28px,4vw,68px);border-radius:28px;background:#f5f5f7}
+.feature>img{height:auto;border-radius:20px}
+.study section h2{margin:0 0 22px;text-wrap:balance}
+.study section p{font-size:clamp(17px,1.55vw,22px);line-height:1.5;color:#49494f;margin:0;max-width:62ch}
+.chapter{margin:clamp(64px,9vw,144px) 6.25%;grid-template-columns:1fr 1fr}
+.chapter figure{margin:0;text-align:center;background:#f5f5f7;border-radius:28px;padding:clamp(20px,3vw,44px)}
+.chapter figure img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain}
+.chapter figure .mark{height:110px}.chapter figure b{display:none}
+.chapter figcaption{margin-top:16px;font-size:14px;color:#59595e}
+.outcome{background:#f5f5f7;padding:clamp(60px,8vw,120px) 6.25%}
+.outcome>div{max-width:790px;margin:auto}.outcome .pill{margin-top:32px}
+@media(max-width:734px){.feature,.chapter{grid-template-columns:1fr}.feature{margin:0 6.25%;padding:26px;gap:24px}.chapter{gap:26px}.study .back{margin-bottom:24px}}
+@media(prefers-reduced-motion:reduce){.case-cover img{transition:none}}
