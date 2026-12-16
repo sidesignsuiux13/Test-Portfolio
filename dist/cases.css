@@ -25,3 +25,15 @@
 .outcome>div{max-width:790px;margin:auto}.outcome .pill{margin-top:32px}
 @media(max-width:734px){.feature,.chapter{grid-template-columns:1fr}.feature{margin:0 6.25%;padding:26px;gap:24px}.chapter{gap:26px}.study .back{margin-bottom:24px}}
 @media(prefers-reduced-motion:reduce){.case-cover img{transition:none}}
+#work>h1{margin-bottom:clamp(28px,4vw,64px)}
+.nav-contact{border:0;background:none;padding:0;color:inherit;font:inherit}
+.nav-contact:hover{text-decoration:underline}
+dialog.email-dialog{position:fixed;inset:0;margin:auto;border:0;border-radius:28px;padding:44px 32px 24px;width:min(420px,90vw);max-height:90dvh;height:fit-content;background:white;color:#1d1d1f;text-align:center}
+.email-dialog::backdrop{background:#16161b60;backdrop-filter:blur(8px)}
+.email-dialog h2{margin:8px 0 18px;font-size:36px}
+.email-address{font-size:clamp(18px,4vw,23px);user-select:all;margin:0 0 28px}
+.email-status{font-size:14px;min-height:20px;margin:12px 0 0}
+.dismiss{position:absolute;right:12px;top:10px;border:0;background:#eeeef0;border-radius:50%;width:36px;height:36px;display:grid;place-items:center;font-size:24px;line-height:1}
+html:has(.email-dialog[open]){overflow:hidden}
+html.smooth-wheel{scroll-behavior:auto}
+@media(prefers-reduced-motion:reduce){html,.projects{scroll-behavior:auto}}
